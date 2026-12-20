@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.ozumbilling.mobile"
+    namespace = "com.shara.mobile"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.ozumbilling.mobile"
+        applicationId = "com.shara.mobile"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
