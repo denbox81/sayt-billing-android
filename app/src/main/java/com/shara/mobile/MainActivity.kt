@@ -1,4 +1,4 @@
-package com.ozumbilling.mobile
+package com.shara.mobile
 
 import android.annotation.SuppressLint
 import android.app.AlertDialog
@@ -31,11 +31,11 @@ class MainActivity : ComponentActivity() {
     private lateinit var prefs: SharedPreferences
 
     private val configUrl =
-        "https://cdn.jsdelivr.net/gh/denbox81/ozum-billing-android@main/config.json"
+        "https://cdn.jsdelivr.net/gh/denbox81/sayt-billing-android@main/config.json"
 
     // ▼ Замените на ваш актуальный адрес панели (или оставьте — тогда возьмётся из config.json)
-    private val defaultHomeUrl = "http://185.174.139.84:5000/dealer_login"
-    private val defaultHost = "185.174.139.84"
+    private val defaultHomeUrl = "http://132.243.27.195:5000/dealer_login"
+    private val defaultHost = "132.243.27.195"
 
     private var homeUrl: String = defaultHomeUrl
     private var panelHost: String = defaultHost
